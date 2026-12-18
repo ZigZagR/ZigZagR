@@ -1,3 +1,5 @@
+![ZigZagR banner: an anime girl in headphones holding a cat above a neon-lit city street](./zigzagr-banner.webp)
+
 # Hi, I’m Zig.
 
 I build C++ games and Python tools. One Card Maze is a puzzle game where pulling a lever rotates the maze and changes which doors are open.
@@ -23,4 +25,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![Alt text](https://imgs.search.brave.com/M-g4iku1TiXUlMZTaK4PGd-ZZRSEadYbvOsEVsMvGFU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saDMu/Z29vZ2xldXNlcmNv/bnRlbnQuY29tL2Qv/MWFjaWFaVndiR0M3/RkxXZHhYWExpWmNj/U1BnblNsQXhzPWM)
+<sub>Banner adapted from [TuneZoro’s illustration on Pixabay](https://pixabay.com/illustrations/anime-girl-headphones-night-city-9950451/).</sub>
